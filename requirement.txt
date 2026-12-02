@@ -1,4 +1,0 @@
-streamlit>=1.51
-pandas
-openpyxl
-plotly
